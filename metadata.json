@@ -1,0 +1,6 @@
+{
+  "name": "大健康机构短剧获客诊断",
+  "description": "面向大健康机构的老板与运营管理者的专业短剧获客诊断工具，提供深度、多维度的专业诊断分析与落地改进建议。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
